@@ -24,3 +24,20 @@ def longest_word(text):
         return ""
     return max(words, key=len)
 
+
+def longest_sentence(text):
+    sentences = text.split('.')
+    sentences = [s for s in sentences if s.strip()]
+    if not sentences:
+        return ""
+    return max(sentences, key=len)
+
+
+def longest_paragraph(text):
+    paragraph = text.split('\n\n')
+    paragraph = [p for p in paragraph if p.strip()]
+    if not paragraph:
+        return ""
+    return max(paragraph, key=len)
+
+
