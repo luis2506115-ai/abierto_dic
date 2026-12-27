@@ -17,13 +17,16 @@ jobs:
     - name: Setup Python
       uses: actions/setup-python@v6
       with:
-        python-version: '3.9.6'
+        python-version: '3.12'
         
     - name: install dependencies
       run: pip install -r requirements-dev.txt
 
     - name: Check linting
       run: ruff check .
+
+    - name: Run tests
+      run: pytest
 
     
     
