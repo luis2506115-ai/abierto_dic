@@ -3,11 +3,10 @@ import sys
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from analyzer.text_analyzer import(
-    count_words,
+from analyzer.text_analyzer import (
     count_characters,
     count_sentences,
-    count_paragraphs,
+    count_words,
     longest_word,
 )
 
